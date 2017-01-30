@@ -10,3 +10,10 @@ If you need to specify full path to executables and path contains space, you nee
     "C:\Program Files\VideoLAN\VLC\vlc.exe" -
 
 For macOS and GNU/Linux simply omit the `.exe` file extension.
+
+# What packages I need to install on Ubuntu or Debian?
+
+To build on Ubuntu or debian you need need to install following packages:
+- g++
+- cmake
+- qtbase5-dev
