@@ -1,4 +1,4 @@
-# What command I need to use for streaming video?
+# What command to use for streaming video?
 
 - [mpv](https://mpv.io/): `mpv.exe -`
 - [ffplay](https://ffmpeg.org/ffplay.html): `ffplay.exe -i -`
