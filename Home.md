@@ -16,7 +16,6 @@ For macOS and GNU/Linux simply omit the `.exe` file extension.
     sudo dpkg -i rclone-browser_1.2-1_amd64.deb
     sudo apt install -f -y
 
-# How to make GUI to use Ubuntu default theme?
 # What packages to install on Ubuntu or Debian for building from source?
 
 To build on Ubuntu or Debian install following:
