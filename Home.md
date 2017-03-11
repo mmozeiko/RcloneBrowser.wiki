@@ -11,9 +11,14 @@ If you need to specify full path to executables and path contains space, you nee
 
 For macOS and GNU/Linux simply omit the `.exe` file extension.
 
-# What packages I need to install on Ubuntu or Debian?
+# How to install deb file on Ubuntu or debian?
 
-To build on Ubuntu or debian you need need to install following packages:
-- g++
-- cmake
-- qtbase5-dev
+    sudo dpkg -i rclone-browser_1.2-1_amd64.deb
+    sudo apt install -f -y
+
+# How to make GUI to use Ubuntu default theme?
+# What packages to install on Ubuntu or Debian for building from source?
+
+To build on Ubuntu or Debian install following:
+
+    sudo apt install g++ cmake qtbase5-dev
